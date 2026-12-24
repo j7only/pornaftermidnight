@@ -1,0 +1,13 @@
+/* Custom styles for this site. */
+body{background-color:#04121f;background-image:url("../images/background.jpg");background-position:center center;background-size:cover;background-repeat:no-repeat;background-attachment:fixed}
+.whitetext {color: #c6d8a0}
+.entry-footer {display: none}
+.site-footer {display: none}
+a {color: white}
+.site-header {display: none}
+h2 {font-family: Georgia; font-size: 4.5rem; margin-bottom: 1em; overflow-wrap: normal; word-break: normal}
+p {font-family: Verdana}
+p.icons img {margin: 0 0.5em 1em 0.5em}
+.bandcamp-embed {min-width: 350px}
+p.sixtychars {max-width: 32em}
+.wp-block-image img:hover {transform: scale(1.2); transition: transform .2s; z-index: 100}
